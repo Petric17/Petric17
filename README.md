@@ -1,4 +1,4 @@
-Hi there 👋
+Hi there 
 
 Geospatial analyst @ Grab
  Geography Student
